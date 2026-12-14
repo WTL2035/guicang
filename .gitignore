@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+
+# Android Studio / IDE
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本机 SDK 路径
+local.properties
+
+# 签名私钥与密码，绝不入库
+key.properties
+release/*.jks
+release/*.keystore
+*.keystore
+
+# 构建产物与日志
+*.apk
+*.log
+
+# 内部设计探索与素材，不公开
+design/
+
+# 系统文件
+.DS_Store
+Thumbs.db

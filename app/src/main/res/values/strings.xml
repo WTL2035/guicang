@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">归仓</string>
+    <string name="app_tagline">分享来的文件，稳稳归仓</string>
+
+    <string name="save_subtitle_known">来源：%1$s</string>
+    <string name="save_subtitle_unknown">来源无法识别，将归入 SharedUnknown</string>
+    <string name="status_waiting">等待保存</string>
+    <string name="status_in_progress">正在保存…</string>
+    <string name="status_saved">已保存</string>
+    <string name="status_failed">失败：%1$s</string>
+    <string name="status_saving_counter">正在保存 %1$d/%2$d</string>
+    <string name="status_current_file">正在处理：%1$s</string>
+    <string name="summary_success">已保存 %1$d 个文件</string>
+    <string name="summary_partial">%1$d 个成功，%2$d 个失败</string>
+    <string name="summary_failed">保存失败</string>
+    <string name="summary_cancelled">已取消</string>
+    <string name="summary_empty">没有可保存的文件</string>
+    <string name="summary_location">位置：%1$s</string>
+    <string name="action_done">完成</string>
+    <string name="action_cancel">取消</string>
+
+    <string name="file_size_unknown">大小未知</string>
+    <string name="file_target">归入 %1$s</string>
+
+    <string name="reason_permission">没有读取该文件的权限</string>
+    <string name="reason_source_missing">源文件已不存在或无法访问</string>
+    <string name="reason_no_stream">无法打开来源文件</string>
+    <string name="reason_io">读写失败：%1$s</string>
+    <string name="reason_io_plain">读写失败</string>
+    <string name="reason_unknown">未知错误</string>
+    <string name="reason_no_target">系统未返回目标文件位置</string>
+    <string name="reason_no_target_stream">无法创建目标文件</string>
+
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_desc">在任意 App 里分享或打开文件，选择「归仓」，文件就会按来源 App 归入下载目录。</string>
+    <string name="feature_zero_permission_title">零权限</string>
+    <string name="feature_zero_permission_desc">不申请任何 Android 权限</string>
+    <string name="feature_no_network_title">不联网</string>
+    <string name="feature_no_network_desc">没有网络代码，也不上传任何数据</string>
+    <string name="feature_no_persist_title">不驻留</string>
+    <string name="feature_no_persist_desc">无服务、广播和自启，保存完即退出</string>
+    <string name="about_how_title">怎么用</string>
+    <string name="about_how_one">1. 在任意 App 里点「分享」或「打开方式」</string>
+    <string name="about_how_two">2. 在列表中选择「归仓」</string>
+    <string name="about_how_three">3. 文件按来源归入 Download/包名/ 目录</string>
+    <string name="about_saved_title">保存位置</string>
+    <string name="about_saved_value">Download/&lt;来源包名&gt;/</string>
+    <string name="about_author_title">作者</string>
+    <string name="about_author_name">WTL2035</string>
+    <string name="about_github_title">GitHub 主页</string>
+    <string name="about_github_value">github.com/WTL2035</string>
+    <string name="about_footer">归仓 · 只做一件小事</string>
+    <string name="no_browser">没有找到可以打开链接的浏览器</string>
+    <string name="app_icon_desc">归仓图标：一个收纳盒</string>
+</resources>

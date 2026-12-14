@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 深绿圆角底 -->
+    <path
+        android:fillColor="#123B2E"
+        android:pathData="M28,4 h52 a24,24 0 0 1 24,24 v52 a24,24 0 0 1 -24,24 h-52 a24,24 0 0 1 -24,-24 v-52 a24,24 0 0 1 24,-24 z" />
+
+    <!-- 抽屉开口先画，文件后画，保证文件在最上层 -->
+    <path
+        android:fillColor="#0E2A20"
+        android:pathData="M39,50 h30 a3,3 0 0 1 3,3 v8 a3,3 0 0 1 -3,3 h-30 a3,3 0 0 1 -3,-3 v-8 a3,3 0 0 1 3,-3 z" />
+
+    <group android:translateX="-1.5" android:translateY="3">
+        <group
+            android:pivotX="54"
+            android:pivotY="36"
+            android:rotation="-8">
+            <path
+                android:fillColor="#E9B44C"
+                android:pathData="M48,24 h12 a4,4 0 0 1 4,4 v16 a4,4 0 0 1 -4,4 h-12 a4,4 0 0 1 -4,-4 v-16 a4,4 0 0 1 4,-4 z" />
+            <path
+                android:pathData="M54,30 V40 M50,36 L54,40 L58,36"
+                android:strokeColor="#17251F"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:strokeWidth="2.4" />
+        </group>
+    </group>
+
+    <path
+        android:fillColor="#F6EDD9"
+        android:pathData="M37,58 h34 a5,5 0 0 1 5,5 v10 a5,5 0 0 1 -5,5 h-34 a5,5 0 0 1 -5,-5 v-10 a5,5 0 0 1 5,-5 z" />
+
+    <path
+        android:pathData="M48,68 H60"
+        android:strokeColor="#123B2E"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+</vector>
